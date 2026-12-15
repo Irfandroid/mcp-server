@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT))
 
 import ui  # noqa: E402
 
-REPO = "https://github.com/Irfandroid/ai-lab-mcp-server"
+REPO = "https://github.com/Irfandroid/mcp-server"
 app = FastAPI(title="MCP server")
 app.mount("/static", StaticFiles(directory=ROOT / "static"), name="static")
 _BUNDLE: dict | None = None

@@ -28,4 +28,4 @@ pytest -q
 | Resource | docs://handbook |
 | Test | real round trip |
 
-Part of [AI Portfolio Lab](https://github.com/Irfandroid/ai-portfolio-lab). MIT licensed.
+MIT licensed.
